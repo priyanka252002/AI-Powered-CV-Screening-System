@@ -1,0 +1,13 @@
+Flask
+pandas
+requests
+google-genai
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+pypdf
+docx2txt
+openpyxl
+python-dotenv

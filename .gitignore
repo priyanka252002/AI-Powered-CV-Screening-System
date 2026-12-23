@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+env*/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.idea/
+.vscode/
+
+# Uploaded candidate data
+uploads/
+resumes/
+*.pdf
+*.docx
+*.xlsx
+*.xls
+
+# Generated results
+top_candidates.xlsx
+top_20_candidates.xlsx
+output/
+results/
+
+# Temporary files
+*.tmp
